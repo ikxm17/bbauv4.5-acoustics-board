@@ -203,6 +203,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=YOYASAFQ
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for AUV4.5-2 Acoustics Board\Design Rule Check - AUV4.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
